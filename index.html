@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أبو علي للحلاقة | فخامة المظهر</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="أبو علي للحلاقة - أفضل خدمات الحلاقة والعناية بالرجل. احجز موعدك الآن.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkShopStatus()">
+
+    <header>
+        <h1 class="glow-text">أبو علي للحلاقة</h1>
+        <div id="shop-status">جاري التحقق من الحالة...</div>
+    </header>
+
+    <section class="booking-container">
+        <h2>اختر خدماتك</h2>
+        <div class="services-grid">
+            <!-- سيتم تكرار هذا الهيكل لكل الخدمات -->
+            <div class="service-card" onclick="toggleService(this, 'حلاقة شعر', 40)">
+                <h3>حلاقة شعر</h3>
+                <span class="price">40 ج.م</span>
+            </div>
+            <div class="service-card" onclick="toggleService(this, 'حلاقة أو تحديد دقن', 20)">
+                <h3>حلاقة أو تحديد دقن</h3>
+                <span class="price">20 ج.م</span>
+            </div>
+            <div class="service-card" onclick="toggleService(this, 'استشوار', 30)">
+                <h3>استشوار</h3>
+                <span class="price">30 ج.م</span>
+            </div>
+            <div class="service-card" onclick="toggleService(this, 'ماسك للبشرة', 20)">
+                <h3>ماسك للبشرة</h3>
+                <span class="price">20 ج.م</span>
+            </div>
+            <div class="service-card" onclick="toggleService(this, 'فرد الشعر', 20)">
+                <h3>فرد الشعر</h3>
+                <span class="price">20 ج.م</span>
+            </div>
+            <div class="service-card" onclick="toggleService(this, 'صبغة شعر', 60)">
+                <h3>صبغة شعر</h3>
+                <span class="price">60 ج.م</span>
+            </div>
+        </div>
+
+        <div class="booking-form">
+            <input type="text" id="client-name" placeholder="اسمك بالكامل">
+            <label>اختر الموعد المفضل:</label>
+            <input type="datetime-local" id="booking-date">
+            <div id="total-price">الإجمالي: 0 ج.م</div>
+            <button class="send-btn" onclick="sendBooking()">تأكيد الحجز عبر واتساب</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>جميع الحقوق محفوظة &copy; 2026</p>
+            <div class="dev-signature">
+                <p>Developed by</p>
+                <h3 class="engineer-name">مهندس إبراهيم سعد عبد المولى</h3>
+                <small>Software Engineer & Web Developer</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
